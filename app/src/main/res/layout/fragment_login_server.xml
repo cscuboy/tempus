@@ -126,7 +126,7 @@
                     android:id="@+id/server_public_url_field"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:hint="@string/la_server_field_server_public_url" />
+                    android:hint="@string/la_server_field_server_public_url" android:text="http://47.119.138.174:7033" />
 
             </com.google.android.material.textfield.TextInputLayout>
 
