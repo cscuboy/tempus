@@ -54,7 +54,7 @@ android {
     productFlavors {
         tempus {
             dimension = "default"
-            applicationId = 'com.eddyizm.tempus'
+            applicationId = 'com.cscuboy.nasmusic'
         }
 
         degoogled {
