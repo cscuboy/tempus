@@ -160,7 +160,7 @@ class LoginServerFragment : Fragment() {
         binding.serverNameField.setText("")
         binding.serverUserField.setText("")
         binding.serverPasswordField.setText("")
-        binding.serverPublicUrlField.setText("")
+        binding.serverPublicUrlField.setText("http://47.119.138.174:7033")
         binding.serverLocalUrlField.setText("")
         binding.serverCertField.setText("")
         binding.serverHeadersSwitch.isChecked = false
